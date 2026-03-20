@@ -1,0 +1,67 @@
+{
+  "app": { "name": "Rayhon", "tagline": "Национальная Кухня" },
+  "tabs": { "menu": "Меню", "cart": "Корзина", "feedback": "Отзыв" },
+  "menu": {
+    "search": "Поиск блюд...",
+    "categories": {
+      "all": "Все",
+      "rice": "Рис",
+      "grill": "Кебаб",
+      "dough": "Тесто",
+      "soup": "Суп",
+      "drinks": "Напитки"
+    },
+    "popular": "Популярное",
+    "outOfStock": "Временно недоступно",
+    "addToCart": "В корзину",
+    "inCart": "Добавлено",
+    "weight": "г",
+    "prepTime": "мин",
+    "quickView": "Подробнее",
+    "close": "Закрыть"
+  },
+  "cart": {
+    "title": "Корзина",
+    "empty": "Корзина пуста",
+    "emptyDesc": "Выберите блюда из меню",
+    "subtotal": "Итого",
+    "delivery": "Доставка",
+    "free": "Бесплатно",
+    "total": "К оплате",
+    "order": "Оформить заказ",
+    "viewBasket": "Смотреть корзину",
+    "items": "блюд",
+    "remove": "Удалить"
+  },
+  "feedback": {
+    "title": "Отзыв",
+    "subtitle": "Ваше мнение важно для нас",
+    "nameLabel": "Ваше имя",
+    "namePlaceholder": "Введите имя",
+    "ratingLabel": "Оценка",
+    "commentLabel": "Комментарий",
+    "commentPlaceholder": "Напишите или оставьте голосовое сообщение...",
+    "voiceTitle": "Голосовое сообщение",
+    "voiceHint": "Нажмите кнопку и говорите",
+    "recording": "Запись...",
+    "recordingDone": "Записано",
+    "play": "Слушать",
+    "stop": "Остановить",
+    "delete": "Удалить",
+    "submit": "Отправить",
+    "success": "Спасибо! Ваш отзыв принят.",
+    "stars": ["Плохо", "Неудовлетворительно", "Средне", "Хорошо", "Отлично"]
+  },
+  "success": {
+    "title": "Заказ принят!",
+    "orderNumber": "Номер заказа",
+    "estimatedTime": "Примерное время",
+    "minutes": "минут",
+    "backToMenu": "Вернуться в меню",
+    "thankYou": "Ваши блюда готовятся 👨‍🍳"
+  },
+  "splash": {
+    "welcome": "Добро пожаловать",
+    "loading": "Загрузка..."
+  }
+}

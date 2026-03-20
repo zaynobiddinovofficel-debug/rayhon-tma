@@ -1,0 +1,67 @@
+{
+  "app": { "name": "Rayhon", "tagline": "National Cuisine" },
+  "tabs": { "menu": "Menu", "cart": "Cart", "feedback": "Feedback" },
+  "menu": {
+    "search": "Search dishes...",
+    "categories": {
+      "all": "All",
+      "rice": "Rice",
+      "grill": "Grill",
+      "dough": "Dough",
+      "soup": "Soup",
+      "drinks": "Drinks"
+    },
+    "popular": "Popular",
+    "outOfStock": "Temporarily unavailable",
+    "addToCart": "Add to cart",
+    "inCart": "Added",
+    "weight": "g",
+    "prepTime": "min",
+    "quickView": "Details",
+    "close": "Close"
+  },
+  "cart": {
+    "title": "Cart",
+    "empty": "Cart is empty",
+    "emptyDesc": "Choose dishes from the menu",
+    "subtotal": "Subtotal",
+    "delivery": "Delivery",
+    "free": "Free",
+    "total": "Total",
+    "order": "Place order",
+    "viewBasket": "View basket",
+    "items": "items",
+    "remove": "Remove"
+  },
+  "feedback": {
+    "title": "Feedback",
+    "subtitle": "Your opinion matters to us",
+    "nameLabel": "Your name",
+    "namePlaceholder": "Enter name",
+    "ratingLabel": "Rating",
+    "commentLabel": "Comment",
+    "commentPlaceholder": "Write or leave a voice message...",
+    "voiceTitle": "Voice message",
+    "voiceHint": "Press the button and speak",
+    "recording": "Recording...",
+    "recordingDone": "Recorded",
+    "play": "Play",
+    "stop": "Stop",
+    "delete": "Delete",
+    "submit": "Submit",
+    "success": "Thank you! Your feedback has been received.",
+    "stars": ["Poor", "Bad", "Average", "Good", "Excellent"]
+  },
+  "success": {
+    "title": "Order placed!",
+    "orderNumber": "Order number",
+    "estimatedTime": "Estimated time",
+    "minutes": "minutes",
+    "backToMenu": "Back to menu",
+    "thankYou": "Your dishes are being prepared 👨‍🍳"
+  },
+  "splash": {
+    "welcome": "Welcome",
+    "loading": "Loading..."
+  }
+}

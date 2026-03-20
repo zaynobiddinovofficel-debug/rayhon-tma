@@ -1,0 +1,67 @@
+{
+  "app": { "name": "Rayhon", "tagline": "Milliy Taomlar" },
+  "tabs": { "menu": "Menyu", "cart": "Savatcha", "feedback": "Fikr" },
+  "menu": {
+    "search": "Taom qidiring...",
+    "categories": {
+      "all": "Barchasi",
+      "rice": "Guruch",
+      "grill": "Kabob",
+      "dough": "Xamir",
+      "soup": "Sho'rva",
+      "drinks": "Ichimlik"
+    },
+    "popular": "Mashhur",
+    "outOfStock": "Vaqtinchalik mavjud emas",
+    "addToCart": "Savatga",
+    "inCart": "Qo'shildi",
+    "weight": "gramm",
+    "prepTime": "min",
+    "quickView": "Batafsil",
+    "close": "Yopish"
+  },
+  "cart": {
+    "title": "Savatcha",
+    "empty": "Savatcha bo'sh",
+    "emptyDesc": "Menyudan taom tanlang",
+    "subtotal": "Jami",
+    "delivery": "Yetkazib berish",
+    "free": "Bepul",
+    "total": "To'lov",
+    "order": "Buyurtma berish",
+    "viewBasket": "Savatcha ko'rish",
+    "items": "ta taom",
+    "remove": "O'chirish"
+  },
+  "feedback": {
+    "title": "Fikr-mulohaza",
+    "subtitle": "Sizning fikringiz bizga muhim",
+    "nameLabel": "Ismingiz",
+    "namePlaceholder": "Ism kiriting",
+    "ratingLabel": "Baholang",
+    "commentLabel": "Izoh",
+    "commentPlaceholder": "Fikringizni yozing yoki ovozli xabar qoldiring...",
+    "voiceTitle": "Ovozli xabar",
+    "voiceHint": "Tugmani bosing va gapiring",
+    "recording": "Yozilmoqda...",
+    "recordingDone": "Yozib olindi",
+    "play": "Tinglash",
+    "stop": "To'xtatish",
+    "delete": "O'chirish",
+    "submit": "Yuborish",
+    "success": "Rahmat! Fikringiz qabul qilindi.",
+    "stars": ["Yomon", "Qoniqarsiz", "O'rtacha", "Yaxshi", "A'lo"]
+  },
+  "success": {
+    "title": "Buyurtma qabul qilindi!",
+    "orderNumber": "Buyurtma raqami",
+    "estimatedTime": "Taxminiy vaqt",
+    "minutes": "daqiqa",
+    "backToMenu": "Menyuga qaytish",
+    "thankYou": "Taomlaring tayyorlanmoqda 👨‍🍳"
+  },
+  "splash": {
+    "welcome": "Xush kelibsiz",
+    "loading": "Yuklanmoqda..."
+  }
+}
